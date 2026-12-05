@@ -1,0 +1,1 @@
+open("/output/entry.txt","w").write('$43,800. BTC grinds lower: the $3.7B liquidation flush cleared the longs, ETF outflows hit $6.2B in November, and weekend liquidity is too thin for a real bounce. Wrong if BTC reclaims $47,400.')
