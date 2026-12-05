@@ -7,3 +7,5 @@ Entry for [Bitcoin Price Call: One Number, One Case](https://make.fun/bounty/u-a
 # Bitcoin Price Call: One Number, One Case
 
 A one-line text entry: a Python program that writes the entry text to /output/entry.txt.
+
+The call: **$46,500 at 21:00 WIB, 5 Dec 2026.** BTC crashed to $41,541 on $3.7B of liquidations, then reclaimed $45,000 — the flush cleared leveraged longs, spot buyers absorbed $43k–$45k, and the relief bounce grinds toward $46,500 by evening. Wrong if $43k breaks; that reopens $41,541.
